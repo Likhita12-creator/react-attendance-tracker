@@ -6,6 +6,15 @@
   height: 40vmin;
   pointer-events: none;
 }
+.container {
+  width: 500px;
+  margin: auto;
+  font-family: Arial, sans-serif;
+}
+
+button {
+  margin-left: 5px;
+}
 
 @media (prefers-reduced-motion: no-preference) {
   .App-logo {
